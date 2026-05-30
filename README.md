@@ -231,12 +231,4 @@ fitconnect/
 AI Model Integration (Fis Fitness - My Fit Guy)
 Fis Fitness is the intelligent recommendation system powered by My Fit Guy, a machine learning model that provides personalized lifestyle recommendations in three key areas:
 
-Team Members
 
-Ahmed Layouni
-
-Youssef Hajckacem
-
-Ahmed Aziz Gharbi
-
-Med Ayoub Ktary
