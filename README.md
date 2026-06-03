@@ -167,26 +167,25 @@ Enter your personal data and receive an instant personalized recommendation.
 
 ```
 fitconnect/
-├── src/
-│   ├── components/              # React UI components
-│   │   ├── LoginPage.tsx
-│   │   ├── RegistrationPage.tsx
-│   │   └── ...
-│   ├── services/
-│   │   └── database.ts          # Mock database service
-│   ├── types.ts                 # TypeScript type definitions
-│   └── App.tsx                  # Main application entry
-├── ml/
-│   ├── lgb_model.pkl            # Category prediction model
-│   ├── lgb_model_balanced.pkl   # Goal prediction model
-│   ├── ml_service.py            # ML inference service (FastAPI)
-│   ├── backend_routes.py        # API routes
-│   ├── test_ml_standalone.py    # Local testing script
+├── backend/
+│   ├── ml/                      # LightGBM models & inference
+│   ├── routes/                  # API route handlers
+│   ├── utils/                   # Helper functions
+│   ├── ai_model.py              # Gemini AI integration
+│   ├── app.py                   # FastAPI application entry
+│   ├── config.py                # Configuration & environment
+│   ├── models.py                # Data models & schemas
+│   ├── seed_data.py             # Database seeding script
 │   └── requirements.txt         # Python dependencies
-├── public/                      # Static assets
-├── vite.config.ts
-├── package.json
-└── index.html
+├── frontend/
+│   ├── components/              # React UI components
+│   ├── services/                # API service layer
+│   ├── App.tsx                  # Main application component
+│   ├── index.tsx                # Application entry point
+│   ├── types.ts                 # TypeScript type definitions
+│   ├── vite.config.ts           # Vite build configuration
+│   └── package.json             # Node.js dependencies
+└── 1.png                        # Platform screenshot
 ```
 
 ---
